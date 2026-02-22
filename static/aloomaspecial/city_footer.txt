@@ -1,0 +1,173 @@
+    <br><br><br><br>
+
+<div id="faq-section" class="faq-section-wrapper">
+
+  <style>
+    /* ============== Scoped FAQ styles ============== */
+    .faq-section-wrapper {
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #715215 0%, #17568e 50%, #50642c 100%);
+      border-radius: 16px;
+      color: #e0e0e0;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      margin: 0 15px;
+    }
+
+    .faq-section-wrapper .faq-title {
+      text-align: center;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: antiquewhite;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      margin-bottom: 2.5rem;
+    }
+
+    .faq-section-wrapper .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .faq-section-wrapper .faq-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .faq-section-wrapper .faq-item {
+      background: rgba(255,255,255,0.92);
+      color: #222;
+      padding: 1.6rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .faq-section-wrapper .faq-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.18);
+    }
+
+    .faq-section-wrapper .faq-question {
+      margin: 0 0 0.9rem 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #0d47a1;
+      line-height: 1.35;
+    }
+
+    .faq-section-wrapper .faq-answer {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Make the image side sticky/fixed on scroll */
+    .faq-section-wrapper .faq-image-side {
+      position: sticky;
+      top: 20px; /* Adjust this value if you have a fixed navbar/header (e.g., 80px or 100px) */
+      align-self: start; /* Keeps it aligned to the top of the grid row */
+      height: fit-content; /* Prevents stretching */
+    }
+
+    .faq-section-wrapper .faq-image-side img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 16px 38px rgba(0,0,0,0.25);
+      object-fit: cover;
+    }
+
+    /* Mobile: Disable sticky behavior and revert to normal flow */
+    @media (max-width: 992px) {
+      .faq-section-wrapper .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .faq-section-wrapper .faq-title {
+        font-size: 2.1rem;
+      }
+
+      .faq-section-wrapper .faq-image-side {
+        position: static; /* No sticky on mobile */
+        top: auto;
+      }
+    }
+  </style>
+
+  <div class="faq-wrapper">
+    <h2 class="faq-title" style="font-size: 35px;">Frequently Asked Questions</h2>
+
+    <div class="faq-grid">
+      <!-- Left column - Questions & Answers -->
+      <div class="faq-content">
+        <div class="faq-item">
+          <h4 class="faq-question">1. How do I determine the right dumpster size for my project?</h4>
+          <div class="faq-answer">
+            Estimating volume can be tricky. A good rule of thumb is that a 10 cubic yard dumpster holds about 3 pickup truck loads, while a 20 yard dumpster holds about 6. If you are dealing with heavy items like concrete, stick to smaller sizes (8 or 10 yards). For whole-home cleanouts, a 30 yard dumpster near me is usually the safer bet to avoid overage charges.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">2. What items are prohibited in the dumpsters?</h4>
+          <div class="faq-answer">
+            While our garbage dumpster rental services accept most household and construction debris, environmental regulations prohibit hazardous materials. This typically includes batteries, paint, tires, asbestos, chemicals, and flammable liquids. If you have specific items in question, let us know, and we can advise on proper disposal methods.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">3. How much does a dumpster rental cost?</h4>
+          <div class="faq-answer">
+            Dumpster rental prices near me vary based on your location, the size of the container, the type of debris, and the rental duration. We strive to offer cheap dumpster rental options by bundling delivery, pickup, and weight limits into one flat rate, so you never face surprise fees on your invoice.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">4. Do I need a permit to rent a dumpster?</h4>
+          <div class="faq-answer">
+            If you plan to place the roll off dumpster on your private driveway, you typically do not need a permit. However, if the bin needs to sit on a public street, sidewalk, or alley, your local city municipality (whether in New York or a small town) will likely require a right-of-way permit. We can help you determine if this is necessary when you book.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <h4 class="faq-question">5. How long can I keep the rental?</h4>
+          <div class="faq-answer">
+            Our standard rental periods are flexible to match your project pace. Whether you need a weekend dumpster rental for a quick cleanout or a longer term for an ongoing construction job, we can adjust the timeline. If you finish early, just call us for a pickup; if you need more time, daily extensions are usually available for a small fee.
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center flex-nowrap pt-xl-0" style="margin-left: 100px; font-family: Verdana, Geneva, Tahoma, sans-serif">
+          <a href="tel:850-332-9639" class="btn-hover-bg btn btn-secondary text-white py-2 px-4 me-3" style="background-color: red; border: solid white; font-size:medium;">CLICK HERE TO CALL US (850) 332-9639</a>
+        </div>
+      </div>
+
+      <!-- Right column - Image (now sticky on desktop) -->
+      <div class="faq-image-side">
+        <img src="../static/images/lockley.jpg" alt="Dumpster Rental Unit" />
+      </div>
+    </div>
+  </div>
+</div>
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
